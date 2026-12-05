@@ -14,6 +14,21 @@
       "author": {
         "name": "ABC IP LAW"
       }
+    },
+    {
+      "name": "abciplaw-goods",
+      "displayName": "ABC IP LAW Trademark Goods Advisor (상표 지정상품 추천)",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/abciplaw/trademark-goods.git",
+        "path": "abciplaw-goods",
+        "ref": "v0.1.0"
+      },
+      "description": "Kept in its own repository (abciplaw/trademark-goods). For anyone preparing a Korean trademark application: turn a business description into Nice classes and ten official KIPO goods/services names per class (13th edition, 2026) with similar-group codes, checked letter by letter against bundled data. Unlike abciplaw, it runs one local Python script (standard library only, no network, no file writes).",
+      "author": {
+        "name": "ABC IP LAW"
+      },
+      "homepage": "https://github.com/abciplaw/trademark-goods"
     }
   ]
 }

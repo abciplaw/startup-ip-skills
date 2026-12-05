@@ -52,7 +52,7 @@ The same plugin includes a second skill for anyone preparing a Korean trademark 
 
 1. asks about the mark and the business in one round;
 2. checks distinctiveness first (descriptive, generic or common terms that fail even with no prior marks);
-3. builds a search plan: goods and services, Nice classes, how to look up Korean similar-group codes, 10–25 phonetic, spelling and meaning variants, and step-by-step KIPRIS instructions;
+3. builds a search plan: goods and services, Nice classes, how to look up Korean similar-group codes (or takes them from a [Trademark Goods Advisor](../README.md#상표-지정상품-추천) table if one is in the folder), 10–25 phonetic, spelling and meaning variants, and step-by-step KIPRIS instructions;
 4. assesses the results **you** bring back from KIPRIS, rating each prior mark (high / caution / low) on similarity of goods and of the marks (appearance, sound, meaning), with ways around each conflict;
 5. optionally zips the output for you to email to ABC IP LAW.
 
