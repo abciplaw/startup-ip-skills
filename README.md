@@ -37,11 +37,22 @@ Claude Code에서 아래 세 줄을 차례로 입력하세요.
 
 에이전트는 웹 검색을 하지 않고 검색 결과를 지어내지 않습니다. 판단은 예비 의견이며 등록 여부에 대한 판단이 아닙니다. 자세한 내용은 [abciplaw/README.md](abciplaw/README.md#선행상표-검색-스킬-trademark-pre-filing-search)에 있습니다.
 
+## 상표 지정상품 추천
+
+지정상품 명칭을 잘못 적어 받는 불필요한 의견제출통지와 추가 비용을 줄이는 스킬입니다. 사업 설명이나 회사소개서를 주시면 상품류를 고르고, 류마다 **지식재산처 고시명칭 10개**를 유사군코드와 함께 골라 출원서에 그대로 옮겨 쓸 수 있는 추천표를 만듭니다. 고른 명칭은 고시상품명칭 13판(2026) 데이터와 한 글자씩 대조합니다. 추천표의 유사군코드는 위의 선행상표 검색으로 바로 이어집니다.
+
+정확한 대조를 위해 파이썬 스크립트 하나(표준 라이브러리, 통신·파일 쓰기 없음)를 실행하므로 **별도 저장소 [abciplaw/trademark-goods](https://github.com/abciplaw/trademark-goods)**에 두었습니다. 설치 방법, 결과 예시, 보안 점검은 그 저장소에 있습니다. 이 마켓플레이스를 추가하셨다면 아래처럼 설치할 수도 있습니다.
+
+```text
+/plugin install abciplaw-goods@startup-ip-skills
+/abciplaw-goods:trademark-goods
+```
+
 ## 보안
 
 설치 전에 회사의 개발자나 보안 담당자가 직접 확인하실 수 있게 [보안 안내(SECURITY.md)](SECURITY.md)에 점검 방법을 정리했습니다.
 
-- **실행되는 코드가 없습니다.** 플러그인은 글(Markdown)과 설정(JSON) 파일뿐이고 hooks, MCP 서버, 스크립트, 실행 파일이 없습니다. 권한 확인 창을 건너뛰는 설정도 없습니다.
+- **실행되는 코드가 없습니다.** `abciplaw` 플러그인은 글(Markdown)과 설정(JSON) 파일뿐이고 hooks, MCP 서버, 스크립트, 실행 파일이 없습니다. 권한 확인 창을 건너뛰는 설정도 없습니다. 목록에 함께 있는 `abciplaw-goods`(지정상품 추천)는 별도 저장소에 있고 스크립트 하나를 실행하므로, 그 저장소의 보안 안내를 따로 보세요. 설치하지 않으면 아무것도 받지 않습니다.
 - **밖으로 보내지 않습니다.** 웹 검색, 업로드, 메일 발송을 하지 말라고 지시하며 예외가 없습니다. 사무소에도 자동으로 보내지 않습니다.
 - **5분이면 직접 확인할 수 있습니다.** 점검 명령을 SECURITY.md에 실었고, 같은 점검이 이 저장소의 모든 변경마다 자동으로 실행됩니다.
 
@@ -62,7 +73,7 @@ Claude Code에서 아래 세 줄을 차례로 입력하세요.
 
 **Startup IP Skills** are open AI-agent skills that startup and SME development teams run on their own projects. They are published by ABC IP LAW, a Korean patent and trademark firm.
 
-The first skill, **Patent Portfolio Discovery** (`/abciplaw:patent-portfolio`), finds patent candidates in your codebase and business context, screens them for patentability, plans a portfolio, and writes a disclosure for each invention worth filing. Output is in Korean by default. The second skill, **Trademark Pre-filing Search** (`/abciplaw:trademark-search`), helps non-specialists preparing a Korean trademark application: it checks distinctiveness, plans a KIPRIS search the user runs themselves, and assesses the prior marks they bring back. See [abciplaw/README.en.md](abciplaw/README.en.md). The plugin is text only, with no executable code, and never sends anything; see [SECURITY.md](SECURITY.md) for a five-minute check you can run before installing, or use [PROMPT.md](abciplaw/PROMPT.md) without installing anything.
+The first skill, **Patent Portfolio Discovery** (`/abciplaw:patent-portfolio`), finds patent candidates in your codebase and business context, screens them for patentability, plans a portfolio, and writes a disclosure for each invention worth filing. Output is in Korean by default. The second skill, **Trademark Pre-filing Search** (`/abciplaw:trademark-search`), helps non-specialists preparing a Korean trademark application: it checks distinctiveness, plans a KIPRIS search the user runs themselves, and assesses the prior marks they bring back. See [abciplaw/README.en.md](abciplaw/README.en.md). A third skill, **Trademark Goods Advisor** (`/abciplaw-goods:trademark-goods`), lives in its own repository, [abciplaw/trademark-goods](https://github.com/abciplaw/trademark-goods), because it runs a small Python script; it is listed in this marketplace as `abciplaw-goods`. The `abciplaw` plugin is text only, with no executable code, and never sends anything; see [SECURITY.md](SECURITY.md) for a five-minute check you can run before installing, or use [PROMPT.md](abciplaw/PROMPT.md) without installing anything.
 
 ```text
 /plugin marketplace add abciplaw/startup-ip-skills
