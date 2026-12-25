@@ -79,14 +79,15 @@ perl -CSD -ne 'print "$ARGV:$.\n" if /[\x{200B}-\x{200F}\x{202A}-\x{202E}\x{2060
 - 모든 변경은 이 저장소의 공개 커밋 기록으로 남습니다. 버전은 `abciplaw/.claude-plugin/plugin.json`의 `version`과 git 태그(`v0.6.1` 등)로 표시합니다.
 - v0.4.0에는 사무소 홈페이지 접수가 열리면 쓰도록 꺼 둔 전송 절차가 지시문에 들어 있었습니다. v0.5.0에서 그 절차를 지우고, 에이전트는 어떤 경우에도 보내지 않도록 바꿨습니다.
 - v0.6.0에서 선행상표 검색 스킬을 더했습니다. 같은 규칙(웹 검색·업로드·발송 없음)을 따르며, 키프리스 검색은 사용자가 직접 하고 에이전트는 사용자가 가져온 결과만 판단합니다.
+- v0.6.1에서 선행상표 검색 스킬이 키프리스에 그대로 붙여 넣을 수 있는 검색식과 유사군코드 식을 함께 제공하도록 개선했습니다.
 
-## 결과를 공개하지 마세요
+## 결과를 공개하지 마세요 (공개 Issues·PR 제한 이유)
 
-프로젝트 내용이나 결과 파일이 담긴 이슈·풀 리퀘스트를 올리지 마세요. 출원 전에 발명을 공개하면 특허를 받기 어려워질 수 있습니다.
+출원 전 발명이나 결과 파일을 공개 게시판(이슈·풀 리퀘스트 등)에 올리면 그 자체로 공지(공개)가 되어 국내·해외 특허 신규성을 잃을 수 있으며, 삭제하더라도 기록이 남을 수 있습니다. **이용자의 신규성 상실 사고를 원천 예방하기 위해 이 저장소의 공개 Issues·PR 작성은 제한합니다.**
 
-## 문제 신고
+## 문제 신고 및 문의
 
-보안 문제를 발견하시면 abcip@abcip.co.kr로 알려 주세요. 기밀이 없는 내용이면 GitHub 이슈로 남기셔도 됩니다.
+보안 문제, 오타·버그 제보, 개선 의견 및 검토 의뢰는 모두 비공개 이메일(`abcip@abcip.co.kr`)로 보내 주세요.
 
 ---
 
@@ -109,8 +110,8 @@ This page lists what to check before installing the plugin, with a way to verify
 
 **Stricter use**: keep permission prompts on (do not use modes that auto-approve everything); deny web tools with `{"permissions": {"deny": ["WebFetch", "WebSearch"]}}` in `.claude/settings.local.json`; use Claude Code's `/sandbox` to restrict shell network access (macOS, Linux, WSL2); pin a tag; or skip installation and have the agent read a single file with the same content: [abciplaw/PROMPT.md](abciplaw/PROMPT.md) (patent portfolio) or [abciplaw/PROMPT-trademark-search.md](abciplaw/PROMPT-trademark-search.md) (trademark search).
 
-**Change history**: v0.4.0 contained a dormant submission procedure for a future website intake. v0.5.0 removed it; the agent never sends anything. v0.6.0 added the trademark-search skill under the same rules: the user runs the KIPRIS search and the agent only assesses the results they bring back.
+**Change history**: v0.4.0 contained a dormant submission procedure for a future website intake. v0.5.0 removed it; the agent never sends anything. v0.6.0 added the trademark-search skill under the same rules: the user runs the KIPRIS search and the agent only assesses the results they bring back. v0.6.1 added ready-to-paste KIPRIS search expressions to the trademark-search skill.
 
-**Do not post your results** in issues or pull requests. Publishing an invention before filing can make it unpatentable.
+**Why public Issues & PRs are restricted (Novelty protection)**: Publishing an invention or output files in public issues or pull requests can destroy patent novelty worldwide, even if later deleted. To protect users from accidental disclosure, public issues and PRs are restricted on this repository.
 
-**Reporting**: email abcip@abcip.co.kr. Use a GitHub issue only if the report contains nothing confidential.
+**Reporting**: Send all security reports, bug reports, and inquiries privately via email to `abcip@abcip.co.kr`.

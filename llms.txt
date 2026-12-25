@@ -1,0 +1,17 @@
+# Startup IP Skills (abciplaw/startup-ip-skills)
+
+> Zero-code, zero-network AI agent skills for startup and SME engineering teams: Patent Portfolio Discovery (`/abciplaw:patent-portfolio`) and Korean Trademark Pre-filing Search (`/abciplaw:trademark-search`), maintained by ABC IP LAW (ABC특허법률사무소).
+
+## Skills included (`v0.6.1`, Markdown & JSON only)
+- `patent-portfolio` (`abciplaw/skills/patent-portfolio/SKILL.md`, single-file `abciplaw/PROMPT.md`): Codebase & business context scan -> patentability screening (출원 권장 / 보강 후 검토 / 출원 비권장) -> tiered portfolio & IR draft -> invention disclosure drafts.
+- `trademark-search` (`abciplaw/skills/trademark-search/SKILL.md`, single-file `abciplaw/PROMPT-trademark-search.md`): Distinctiveness check -> ready-to-paste KIPRIS search expressions & similar-group plan -> conflict risk assessment on user-fetched prior marks.
+
+## Security & novelty protection
+- `abciplaw/` contains Markdown and JSON only, verified on every push by `.github/workflows/plugin-safety-check.yml`.
+- Public GitHub Issues/PRs are restricted to prevent accidental novelty loss of unpublished inventions. Contact privately via `abcip@abcip.co.kr`.
+
+## Related ABC IP LAW resources
+- Official 45 KIPO/IPTAB guidelines local MCP server: https://github.com/abciplaw/kipo-guides-mcp
+- Korean IP practice workflows: https://github.com/abciplaw/korean-ip-skills
+- Remote AI connector (consultation & firm info): https://abcip.co.kr/mcp (guide: https://abcip.co.kr/ai-connector)
+- Firm llms.txt: https://abcip.co.kr/llms.txt

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "repository": "https://github.com/abciplaw/startup-ip-skills",
+  "organization": {
+    "name": "ABC IP LAW (ABC특허법률사무소)",
+    "url": "https://abcip.co.kr",
+    "email": "abcip@abcip.co.kr",
+    "llms_txt": "https://abcip.co.kr/llms.txt",
+    "remote_mcp": "https://abcip.co.kr/mcp"
+  },
+  "plugin": {
+    "name": "abciplaw",
+    "version": "0.6.1",
+    "license": "Apache-2.0",
+    "security_profile": "zero-code, zero-network, Markdown/JSON only, CI-verified"
+  },
+  "skills": [
+    {
+      "id": "patent-portfolio",
+      "command": "/abciplaw:patent-portfolio",
+      "path": "abciplaw/skills/patent-portfolio/SKILL.md",
+      "single_file_prompt": "abciplaw/PROMPT.md",
+      "audience": "Startup and SME engineering teams",
+      "summary_ko": "코드베이스·문서·사업 맥락에서 특허 후보 발굴, 특허성 예비 판정(출원 권장/보강 후 검토/출원 비권장), 포트폴리오 설계, IR 설명 및 기술설명서 작성",
+      "summary_en": "Discover patent candidates from a codebase and business context, screen patentability, plan a tiered portfolio, and draft invention disclosures"
+    },
+    {
+      "id": "trademark-search",
+      "command": "/abciplaw:trademark-search",
+      "path": "abciplaw/skills/trademark-search/SKILL.md",
+      "single_file_prompt": "abciplaw/PROMPT-trademark-search.md",
+      "audience": "Founders and non-specialists preparing Korean trademark applications",
+      "summary_ko": "상표 식별력 점검, 키프리스 붙여넣기용 검색식·유사군 계획 작성, 사용자가 가져온 선행상표 결과의 유사 위험 분석",
+      "summary_en": "Check Korean trademark distinctiveness, generate ready-to-paste KIPRIS search expressions, and assess prior-mark conflict risks"
+    }
+  ],
+  "related_repositories": [
+    {
+      "name": "abciplaw/kipo-guides-mcp",
+      "url": "https://github.com/abciplaw/kipo-guides-mcp",
+      "role": "Open-source local MCP server and builder for 45 official KIPO and IPTAB regulations"
+    },
+    {
+      "name": "abciplaw/korean-ip-skills",
+      "url": "https://github.com/abciplaw/korean-ip-skills",
+      "role": "Source-grounded Korean IP practice workflows"
+    }
+  ]
+}
