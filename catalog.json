@@ -38,7 +38,7 @@
     {
       "name": "abciplaw/kipo-guides-mcp",
       "url": "https://github.com/abciplaw/kipo-guides-mcp",
-      "role": "Open-source local MCP server and builder for 45 official KIPO and IPTAB regulations"
+      "role": "Open-source local MCP server and builder for 45 official MOIP (formerly KIPO) and IPTAB regulations"
     },
     {
       "name": "abciplaw/korean-ip-skills",

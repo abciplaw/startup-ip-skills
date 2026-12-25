@@ -76,7 +76,7 @@ Claude Code에서 아래 세 줄을 차례로 입력하세요.
 | 저장소 / 서비스 | 대상 | 핵심 기능 |
 |---|---|---|
 | **[abciplaw/startup-ip-skills](https://github.com/abciplaw/startup-ip-skills)** *(현재 저장소)* | 스타트업·개발팀 | 코드 0·네트워크 0 특허 포트폴리오 발굴 + 선행상표 검색(키프리스 검색식) 스킬 |
-| **[abciplaw/kipo-guides-mcp](https://github.com/abciplaw/kipo-guides-mcp)** | 변리사·IP팀·개발자 | 지식재산처·특허심판원 5대 영역 45종 공식 심사기준·로카르노·니스 로컬 MCP 서버 & CLI |
+| **[abciplaw/kipo-guides-mcp](https://github.com/abciplaw/kipo-guides-mcp)** | 변리사·IP팀·개발자 | 지식재산처(MOIP, 구 특허청 KIPO)·특허심판원 5대 영역 45종 공식 심사기준·로카르노·니스 로컬 MCP 서버 & CLI |
 | **[abciplaw/korean-ip-skills](https://github.com/abciplaw/korean-ip-skills)** | IP 실무자·연구자 | 근거 검증(`source-verification`)·수정 범위 통제(`change-control`) 등 한국 IP 실무 워크플로 |
 | **[abcip.co.kr AI 커넥터 (원격 MCP)](https://abcip.co.kr/ai-connector?utm_source=github&utm_medium=readme&utm_campaign=startup_ip_skills)** | Claude·ChatGPT·Codex 사용자 | 설치 없이 `https://abcip.co.kr/mcp` 연결로 사무소 정보 확인 및 변리사 상담 접수 |
 
