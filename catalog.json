@@ -10,7 +10,7 @@
   },
   "plugin": {
     "name": "abciplaw",
-    "version": "0.6.1",
+    "version": "0.7.0",
     "license": "Apache-2.0",
     "security_profile": "zero-code, zero-network, Markdown/JSON only, CI-verified"
   },
@@ -20,9 +20,9 @@
       "command": "/abciplaw:patent-portfolio",
       "path": "abciplaw/skills/patent-portfolio/SKILL.md",
       "single_file_prompt": "abciplaw/PROMPT.md",
-      "audience": "Startup and SME engineering teams",
-      "summary_ko": "코드베이스·문서·사업 맥락에서 특허 후보 발굴, 특허성 예비 판정(출원 권장/보강 후 검토/출원 비권장), 포트폴리오 설계, IR 설명 및 기술설명서 작성",
-      "summary_en": "Discover patent candidates from a codebase and business context, screen patentability, plan a tiered portfolio, and draft invention disclosures"
+      "audience": "Startup and SME founders, product leads, and engineering teams",
+      "summary_ko": "코드베이스·R&D 계획서·IR 자료와 사업 맥락에서 특허 후보 발굴, 비개발자용 2단 일상어 브리핑, 심사관 예상 거절이유 포함 특허성 예비 선별, 상위개념 일반화·영업비밀 분리, 포트폴리오 설계 및 기술설명서 작성",
+      "summary_en": "Discover patent candidates from a codebase and/or R&D proposals and IR decks, brief founders in plain language via two-step dialogue, screen patentability with candid examiner objections, separate core inventions from trade secrets, and draft disclosures"
     },
     {
       "id": "trademark-search",

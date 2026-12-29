@@ -2,8 +2,8 @@
 
 > Zero-code, zero-network AI agent skills for startup and SME engineering teams: Patent Portfolio Discovery (`/abciplaw:patent-portfolio`) and Korean Trademark Pre-filing Search (`/abciplaw:trademark-search`), maintained by ABC IP LAW (ABC특허법률사무소).
 
-## Skills included (`v0.6.1`, Markdown & JSON only)
-- `patent-portfolio` (`abciplaw/skills/patent-portfolio/SKILL.md`, single-file `abciplaw/PROMPT.md`): Codebase & business context scan -> patentability screening (출원 권장 / 보강 후 검토 / 출원 비권장) -> tiered portfolio & IR draft -> invention disclosure drafts.
+## Skills included (`v0.7.0`, Markdown & JSON only)
+- `patent-portfolio` (`abciplaw/skills/patent-portfolio/SKILL.md`, single-file `abciplaw/PROMPT.md`): Codebase and/or R&D proposal & IR deck scan -> plain-language 2-step founder briefing (with conditional internal-tool vs B2B productization branch) -> calibrated patentability filter with examiner expected rejections & Core/Secondary/Product-specific separation -> tiered portfolio, IR draft & invention disclosures.
 - `trademark-search` (`abciplaw/skills/trademark-search/SKILL.md`, single-file `abciplaw/PROMPT-trademark-search.md`): Distinctiveness check -> ready-to-paste KIPRIS search expressions & similar-group plan -> conflict risk assessment on user-fetched prior marks.
 
 ## Security & novelty protection

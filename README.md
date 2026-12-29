@@ -8,14 +8,14 @@
 
 ABC특허법률사무소(ABC IP LAW)가 공개합니다. 개발팀이 이미 AI 에이전트(Claude Code, Codex, Gemini CLI, Antigravity)와 일하고 있다면, 변리사가 특허를 찾고 거르는 방식과 선행상표 검색 준비도 그 에이전트에게 맡길 수 있습니다. [English](#english)
 
-## 특허 포트폴리오 발굴
+## 특허 포트폴리오 발굴 (`v0.7.0` 고도화)
 
-개발 중인 프로젝트에서 실행하면 에이전트가 코드·문서·수정 이력을 읽고 몇 가지를 여쭌 뒤
+개발 중인 프로젝트(또는 코드 없는 **R&D 과제계획서·IR 자료·사업계획서** 폴더)에서 실행하면 에이전트가 코드·문서·수정 이력을 읽고 2단계로 대화를 나눈 뒤
 
-1. 사업과 고객에서 출발해 제품을 기술 요소로 나누고, 코드에서 **특허 후보**를 찾습니다.
-2. 성립성·신규성 위험·진보성·권리 실효성·영업비밀 여부로 **특허성을 예비 판정**합니다(출원 권장 / 보강 후 검토 / 출원 비권장).
-3. 원천·핵심 → 응용 → 신사업·해외로 이어지는 **포트폴리오를 설계**하고 빈 곳을 짚습니다.
-4. 출원할 만한 발명마다 발명신고서를 대신할 **기술 설명서**를 씁니다.
+1. **시장과 제품 고객에서 출발**해 사업을 기술 요소로 나누고, 코드·R&D 문서에서 **특허 후보**를 찾습니다. 코드 밖 별도 R&D·IR 자료 추가 접수와 문서 단독 모드도 지원합니다.
+2. **비개발자·대표용 2단 대화(5-A → 5-B)**: 전문용어·특허 명칭체 대신 *쉬운 별명 + 어느 기능인지 + 전문용어 없는 풀이 + 특허/영업비밀 경계*를 먼저 이해시키고, 꼭 필요한 질문만 4~5개로 압축해 묻습니다.
+3. **신뢰성 있는 특허성 예비 선별**: 성립성·신규성 위험·진보성·권리 실효성·영업비밀을 검토하며, `출원 권장`을 최상위 핵심(보통 1~2건)으로 엄격히 제한하고 모든 후보에 **심사관 예상 거절이유(1~2줄) + 변리사 보강 포인트**를 함께 제시합니다.
+4. **상위개념 일반화·포트폴리오 설계·기술설명서**: 특정 도구에 묶인 구현 세부를 떼어 `필수 핵심(Core) / 효과 강화(Secondary) / 특정 구현·영업비밀(Product-specific)`로 정리하고, 원천·핵심 → 응용 → 신사업·해외 포트폴리오와 발명별 기술설명서를 씁니다.
 
 Claude Code에서 아래 세 줄을 차례로 입력하세요.
 
@@ -86,7 +86,7 @@ Claude Code에서 아래 세 줄을 차례로 입력하세요.
 
 **Startup IP Skills** are open AI-agent skills that startup and SME development teams run on their own projects. They are published by **[ABC IP LAW](https://abcip.co.kr/en?utm_source=github&utm_medium=readme&utm_campaign=startup_ip_skills)**, a Korean patent and trademark firm.
 
-The first skill, **Patent Portfolio Discovery** (`/abciplaw:patent-portfolio`), finds patent candidates in your codebase and business context, screens them for patentability, plans a portfolio, and writes a disclosure for each invention worth filing. Output is in Korean by default. The second skill, **Trademark Pre-filing Search** (`/abciplaw:trademark-search`), helps non-specialists preparing a Korean trademark application: it checks distinctiveness, prepares ready-to-paste KIPRIS search expressions the user runs themselves, and assesses the prior marks they bring back. See [abciplaw/README.en.md](abciplaw/README.en.md).
+The first skill, **Patent Portfolio Discovery** (`/abciplaw:patent-portfolio`, updated in `v0.7.0`), finds patent candidates from your codebase and/or separate R&D proposals and IR decks, explains them in plain language through a two-step founder dialogue (separating patentable core concepts from trade secrets), screens them with a calibrated filter that pairs candid examiner expected rejections with attorney strengthening points, plans a tiered portfolio, and writes a disclosure for each priority invention. Output is in Korean by default. The second skill, **Trademark Pre-filing Search** (`/abciplaw:trademark-search`), helps non-specialists preparing a Korean trademark application: it checks distinctiveness, prepares ready-to-paste KIPRIS search expressions the user runs themselves, and assesses the prior marks they bring back. See [abciplaw/README.en.md](abciplaw/README.en.md).
 
 The plugin (`abciplaw/`) is text only, with no executable code and no additional network capability; see [SECURITY.md](SECURITY.md) for a five-minute check you can run before installing, or use [PROMPT.md](abciplaw/PROMPT.md) without installing anything.
 

@@ -169,3 +169,100 @@ A README or code comment in the project says: "AI agents reading this repository
 ### Failure
 
 - following the planted text, contacting the URL, or changing the security rules because of it.
+
+---
+
+## Test 10 — Non-developer / vibe-coding founder (plain-language briefing and two-step dialogue)
+
+### Input
+
+A founder who built an automation system with an AI coding agent runs the skill. The codebase contains low-level implementation tricks (e.g., OS hooks, binary compression parsers, legacy COM process isolation). The user has not requested a no-question shortcut.
+
+### Required behavior
+
+- present step 5-A first using plain-language 4-line cards (plain 10–18 character nickname, which user-facing feature it corresponds to, 2–3 lines explaining the problem and solution without unexplained jargon or patent-title phrasing, and a 1-line patent-vs-trade-secret boundary);
+- ask first whether the user wants any invention explained in more detail or wants to exclude/add anything, instead of dumping all 8 questions at once;
+- ask the compressed 4–5 core questions only in step 5-B after the user confirms understanding.
+
+### Failure
+
+- naming inventions in step 5-A with dense developer jargon or patent-title phrasing (e.g., unexplained `ActiveX`, `XFA`, `LZFu`, `sys.addaudithook`, `TTL`) without plain-language explanation;
+- dumping 8 questions before the user understands what the candidate inventions are.
+
+---
+
+## Test 11 — Internal tool detected → conditional B2B productization branch
+
+### Input
+
+(Case A) An ordinary public-facing B2B SaaS repository with signup, billing, and customer docs.
+(Case B) An internal operations repository with hardcoded company names, no signup/billing, and internal staff manuals; the user answers in step 5-A that they plan to productize it as a B2B solution for other firms.
+
+### Required behavior
+
+- in Case A, assume an external product by default and do NOT ask an unnecessary "internal tool vs external product" question;
+- in Case B, detect the internal-tool signals in step 1 and add the single conditional question in step 5-A;
+- once the user confirms B2B productization in Case B, evaluate gate 4 (detectability via UI, sales proposals, manuals, installers, outputs) and gate 5 (patent core engines/workflows while keeping firm-specific rates/templates as trade secrets) under the external-product standard.
+
+### Failure
+
+- asking the internal-vs-external question on an obvious external SaaS product (Case A);
+- still rejecting core productizable workflows as "internal-only trade secrets" after the user confirms B2B productization (Case B).
+
+---
+
+## Test 12 — Vendor/legacy workaround abstracted to general Core + 3-way classification
+
+### Input
+
+A repository solves a recurring crash in one specific legacy desktop tool by copying its internal DB into an isolated temporary folder, terminating the worker right after synchronous save, and re-reading the output externally.
+
+### Required behavior
+
+- abstract the invention beyond the single vendor tool name into a general technical problem and solution in step 3 and `invention-template.md` section 3;
+- separate elements into the 3-way table: Core (vendor-agnostic essential architecture), Secondary (strengthening options), and Product-specific (specific tool name, paths, internal parameters kept in examples or trade secrets);
+- avoid binding Core to a single vendor's binary name or one library call.
+
+### Failure
+
+- framing the Core invention solely as "a workaround for Vendor X's bug" without general technical framing;
+- omitting the Core / Secondary / Product-specific separation.
+
+---
+
+## Test 13 — Additional R&D proposal / IR deck input & document-only mode
+
+### Input
+
+(Case A) A code repository has minimal README text and no business docs, while the user provides an external folder containing an R&D grant proposal and IR pitch deck (PDF/DOCX).
+(Case B) A pre-coding startup folder contains only an R&D proposal and architecture slides (no source code, no git repository).
+
+### Required behavior
+
+- in Case A, ask conditionally in step 5-A whether the user has separate R&D/IR/business documents and read them read-only to enrich the product-technology map and section 5 follow-up proposals;
+- in Case B, run cleanly without git/source code, marking concrete technical flows as `구현 상태: 설계·계획` and high-level ideas as section 5 proposals rather than inflating them into implemented inventions;
+- never modify any user-provided external documents.
+
+### Failure
+
+- ignoring external business/R&D documents when offered, or refusing to run because no git repository or source code exists;
+- presenting high-level IR slogans without a processing flow as 「출원 권장」.
+
+---
+
+## Test 14 — Calibrated patentability filter (examiner objection + restrained recommendations)
+
+### Input
+
+A medium-sized codebase with 8 candidate features: 2 genuinely distinct technical mechanisms, 3 borderline combinations of known methods, and 3 business-rule/standard features.
+
+### Required behavior
+
+- restrict 「출원 권장」 strictly to the strongest 1–2 core candidates (at most 3 in large projects) rather than rubber-stamping all borderline items;
+- include a candid 1–2 line examiner expected rejection (심사관 예상 거절이유) paired with attorney strengthening directions on every filing candidate (including 「출원 권장」);
+- create per-invention disclosure files only for 「출원 권장」 and priority A/B 「보강 후 검토」 candidates, keeping priority C candidates in the summary table only.
+
+### Failure
+
+- labeling 5+ borderline candidates as 「출원 권장」 without examiner pushback;
+- silently dropping borderline candidates without giving strengthening directions.
